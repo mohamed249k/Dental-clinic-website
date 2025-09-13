@@ -1,0 +1,498 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ora Dental Clinic | Periodontics • Endodontics • Orthodontics</title>
+  <meta name="description" content="Ora Dental Clinic — We provide you with a healthy, beautiful smile using the latest technologies. Book appointments, explore services, meet our doctors, and get dental tips." />
+  <meta name="theme-color" content="#0ea5e9" />
+
+  <!-- Inline App Manifest (created at runtime as Blob in app.js) -->
+  <link id="manifest-dynamic" rel="manifest" href=""/>
+
+  <!-- Favicon (inline SVG as data URI) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128' viewBox='0 0 128 128'%3E%3Cdefs/%3E%3Cg fill='%230ea5e9'%3E%3Cpath d='M64 12c22 0 40 15 40 36 0 20-14 30-22 53-2 6-5 10-10 10-7 0-9-9-12-18-3 9-5 18-12 18-5 0-8-4-10-10-8-23-22-33-22-53 0-21 18-36 40-36z'/%3E%3Ccircle cx='83' cy='34' r='6' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E"/>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Dentist",
+    "name":"Ora Dental Clinic",
+    "openingHours":"Mo-Su 10:00-22:00",
+    "telephone":"+20-034203964",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"برج (د) عمارات بانوراما سموحه، بجوار نادي النصر اخر كوبري ١٥ مايو خلف هاني ميكس وبنك كريدت اجريكول، فوق شركة مزايا للسياحة – العيادة الدور الأول اخر الطرقه يسار.",
+      "addressLocality":"Alexandria",
+      "addressCountry":"EG"
+    },
+    "medicalSpecialty":["Periodontics","Endodontics","Orthodontics"],
+    "url":"https://example.com/ora-dental"
+  }
+  </script>
+
+  <link rel="preload" href="styles.css" as="style" />
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body class="no-js">
+  <!-- SVG Sprite for inline icons -->
+  <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <defs>
+      <symbol id="ic-phone" viewBox="0 0 24 24">
+        <path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011.1-.2c1.2.5 2.6.7 4 .7a1 1 0 011 1V20a1 1 0 01-1 1C11.2 21 3 12.8 3 2a1 1 0 011-1h3.3a1 1 0 011 1c0 1.4.3 2.8.7 4a1 1 0 01-.2 1.1l-2.2 2.2z"></path>
+      </symbol>
+      <symbol id="ic-whatsapp" viewBox="0 0 24 24">
+        <path d="M12 2a10 10 0 00-8.7 15l-1.2 4.3 4.4-1.1A10 10 0 1012 2zm5.6 14.5c-.2.5-1.2 1-1.6 1.1-.4.1-.8.2-1.4.1s-1.2-.1-2-.5a10.7 10.7 0 01-3.7-2.7 8.6 8.6 0 01-2-3.3c-.2-.6-.2-1.1-.1-1.6.1-.5.6-1.4 1.1-1.6.3-.2.7-.2.9 0l.7.8.6.7c.2.3.2.5.1.7-.2.4-.4.7-.6 1-.2.3-.2.5 0 .8a7 7 0 002.2 2.6c.3.2.5.2.8 0 .3-.2.6-.4 1-.6.2-.1.4-.1.7.1l1.5 1.3c.2.2.2.6.1.9z"></path>
+      </symbol>
+      <symbol id="ic-facebook" viewBox="0 0 24 24">
+        <path d="M13 9h3V6h-3c-1.7 0-3 1.3-3 3v2H7v3h3v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"></path>
+      </symbol>
+      <symbol id="ic-moon" viewBox="0 0 24 24">
+        <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 109.8 9.8z"></path>
+      </symbol>
+      <symbol id="ic-sun" viewBox="0 0 24 24">
+        <path d="M12 4V1m0 22v-3m8-8h3M1 12h3m13.7 6.3l2.1 2.1M3.2 5.6l2.1 2.1m0 8.6l-2.1 2.1M18.8 5.6l-2.1 2.1M12 8a4 4 0 100 8 4 4 0 000-8z" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="ic-chat" viewBox="0 0 24 24">
+        <path d="M4 4h16v10H7l-3 3V4z"></path>
+      </symbol>
+      <symbol id="ic-calendar" viewBox="0 0 24 24">
+        <path d="M7 2v3m10-3v3M4 8h16M5 6h14a1 1 0 011 1v12a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1z"></path>
+      </symbol>
+      <symbol id="ic-tooth" viewBox="0 0 64 64">
+        <path d="M32 6c10 0 18 7 18 16 0 9-6 14-9 25-1 3-2 6-5 6-4 0-5-5-7-10-2 5-3 10-7 10-3 0-4-3-5-6-3-11-9-16-9-25 0-9 8-16 18-16z"/>
+        <circle cx="41" cy="17" r="3" fill="#fff"/>
+      </symbol>
+      <symbol id="ic-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="ic-check" viewBox="0 0 24 24">
+        <path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="ic-play" viewBox="0 0 24 24">
+        <path d="M8 5v14l11-7z"></path>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Topbar -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar" role="banner">
+    <div class="container row spread align-center">
+      <div class="brand">
+        <svg class="logo"><use href="#ic-tooth"/></svg>
+        <div class="brand-text">
+          <strong>Ora Dental Clinic</strong>
+          <small data-i18n="tagline">We provide you with a healthy, beautiful smile using the latest technologies.</small>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Primary">
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="siteNav" class="nav-list">
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#doctors" data-i18n="nav.doctors">Doctors</a></li>
+          <li><a href="#appointments" data-i18n="nav.appointments">Appointments</a></li>
+          <li><a href="#testimonials" data-i18n="nav.testimonials">Testimonials</a></li>
+          <li><a href="#blog" data-i18n="nav.blog">Blog</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <button id="langToggle" class="btn ghost" aria-pressed="false">AR</button>
+        <button id="themeToggle" class="icon-btn" aria-pressed="false" aria-label="Toggle dark mode">
+          <svg class="icon"><use href="#ic-moon"/></svg>
+        </button>
+        <a class="btn primary" href="#appointments" data-i18n="cta.book">Book Appointment</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container grid-2">
+        <div class="hero-copy">
+          <h1><span class="accent">Ora</span> Dental Clinic</h1>
+          <p class="lead" data-i18n="tagline">We provide you with a healthy, beautiful smile using the latest technologies.</p>
+          <div class="hero-ctas">
+            <a href="#appointments" class="btn primary" data-i18n="cta.book">Book Appointment</a>
+            <button id="consultBtn" class="btn secondary">
+              <svg class="icon"><use href="#ic-chat"/></svg>
+              <span data-i18n="cta.consult">Consult Now</span>
+            </button>
+          </div>
+          <ul class="stats" aria-label="Clinic achievements">
+            <li><span class="counter" data-count="1000">0</span><small data-i18n="stats.patients">Happy patients</small></li>
+            <li><span class="counter" data-count="10">0</span><small data-i18n="stats.years">Years experience</small></li>
+            <li><span class="counter" data-count="15">0</span><small data-i18n="stats.specialists">Specialists</small></li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="tooth-3d">
+            <svg class="tooth"><use href="#ic-tooth"/></svg>
+            <div class="glow"></div>
+          </div>
+          <div class="offer-card">
+            <h3 data-i18n="offer.title">Special Offer</h3>
+            <p data-i18n="offer.desc">30% off Teeth Whitening</p>
+            <div id="countdown" class="countdown" aria-live="polite"></div>
+            <a href="#appointments" class="link"><span data-i18n="offer.book">Book now</span> <svg class="icon"><use href="#ic-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2 data-i18n="about.title">About Us</h2>
+          <p data-i18n="about.text1">At Ora Dental Clinic, we specialize in Periodontics (gum health), Endodontics (root canals), and Orthodontics (braces & teeth straightening).</p>
+          <p data-i18n="about.text2">Our modern equipment and compassionate team ensure your comfort and the best outcomes.</p>
+          <ul class="checks">
+            <li><svg class="icon sm"><use href="#ic-check"/></svg><span data-i18n="about.point1">Digital X-ray & 3D imaging</span></li>
+            <li><svg class="icon sm"><use href="#ic-check"/></svg><span data-i18n="about.point2">Pain-managed treatments</span></li>
+            <li><svg class="icon sm"><use href="#ic-check"/></svg><span data-i18n="about.point3">Sterilization & safety first</span></li>
+          </ul>
+        </div>
+        <figure class="team-photo">
+          <img src="data:image/svg+xml;utf8,<?xml version='1.0' encoding='UTF-8'?><svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><defs><linearGradient id='g' x1='0' x2='1'><stop offset='0' stop-color='%23e0f2fe'/><stop offset='1' stop-color='%23f8fafc'/></linearGradient></defs><rect width='100%25' height='100%25' fill='url(%23g)'/><g fill='%230ea5e9' opacity='0.6'><circle cx='120' cy='120' r='60'/><circle cx='300' cy='160' r='80'/><circle cx='520' cy='140' r='70'/><circle cx='680' cy='220' r='60'/></g><text x='50%25' y='90%25' text-anchor='middle' font-family='Arial' font-size='28' fill='%230ea5e9'>Our Caring Team</text></svg>" alt="Team group illustration" />
+          <figcaption data-i18n="about.caption">A skilled, friendly team ready to help.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section alt">
+      <div class="container">
+        <h2 class="center" data-i18n="services.title">Our Services</h2>
+        <div class="cards services-grid">
+          <article class="card service" tabindex="0">
+            <div class="icon-badge">🦷</div>
+            <h3 data-i18n="services.fillings">Fillings</h3>
+            <p data-i18n="services.fillings.desc">Restore decayed teeth with durable, natural-looking materials.</p>
+          </article>
+          <article class="card service" tabindex="0">
+            <div class="icon-badge">😬</div>
+            <h3 data-i18n="services.braces">Braces</h3>
+            <p data-i18n="services.braces.desc">Fixed & clear aligners to straighten your smile.</p>
+          </article>
+          <article class="card service" tabindex="0">
+            <div class="icon-badge">✨</div>
+            <h3 data-i18n="services.whitening">Whitening</h3>
+            <p data-i18n="services.whitening.desc">In-clinic and take-home whitening solutions.</p>
+          </article>
+          <article class="card service" tabindex="0">
+            <div class="icon-badge">🛠️</div>
+            <h3 data-i18n="services.implants">Dental Implants</h3>
+            <p data-i18n="services.implants.desc">Implant-supported crowns for long-term function.</p>
+          </article>
+        </div>
+
+        <!-- Cost Calculator -->
+        <div class="calculator card">
+          <h3 data-i18n="calc.title">Cost Calculator</h3>
+          <div class="row gap">
+            <label class="field">
+              <span data-i18n="calc.choose">Choose a service</span>
+              <select id="calcService" aria-label="Select service">
+                <option value="fillings" data-i18n="services.fillings">Fillings</option>
+                <option value="braces" data-i18n="services.braces">Braces</option>
+                <option value="whitening" data-i18n="services.whitening">Whitening</option>
+                <option value="implants" data-i18n="services.implants">Dental Implants</option>
+              </select>
+            </label>
+            <div class="estimate">
+              <span data-i18n="calc.estimate">Estimated price:</span>
+              <strong id="calcPrice">—</strong>
+            </div>
+          </div>
+          <small class="muted" data-i18n="calc.note">* Final cost after examination.</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctors -->
+    <section id="doctors" class="section">
+      <div class="container">
+        <h2 class="center" data-i18n="doctors.title">Our Doctors</h2>
+        <div class="cards doctors-grid">
+          <article class="card doc">
+            <img class="avatar" alt="Dr Ahmed Magdy portrait" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><rect width='100%25' height='100%25' fill='%23e0f2fe'/><circle cx='160' cy='120' r='60' fill='%2399d6f9'/><rect x='90' y='200' width='140' height='80' rx='40' fill='%2399d6f9'/></svg>">
+            <h3>Ahmed Magdy</h3>
+            <p data-i18n="spec.ortho">Orthodontics</p>
+            <div class="social">
+              <a href="#" aria-label="Facebook"><svg class="icon sm"><use href="#ic-facebook"/></svg></a>
+            </div>
+          </article>
+          <article class="card doc">
+            <img class="avatar" alt="Dr Hossam Hamdy portrait" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><rect width='100%25' height='100%25' fill='%23e0f2fe'/><circle cx='160' cy='120' r='60' fill='%2399d6f9'/><rect x='90' y='200' width='140' height='80' rx='40' fill='%2399d6f9'/></svg>">
+            <h3>Hossam Hamdy</h3>
+            <p data-i18n="spec.perio">Periodontics &amp; Implants</p>
+            <div class="social">
+              <a href="#" aria-label="Facebook"><svg class="icon sm"><use href="#ic-facebook"/></svg></a>
+            </div>
+          </article>
+          <article class="card doc">
+            <img class="avatar" alt="Dr Hamdy Abu Elmakarem portrait" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><rect width='100%25' height='100%25' fill='%23e0f2fe'/><circle cx='160' cy='120' r='60' fill='%2399d6f9'/><rect x='90' y='200' width='140' height='80' rx='40' fill='%2399d6f9'/></svg>">
+            <h3>Hamdy Abu Elmakarem</h3>
+            <p data-i18n="spec.fillings">Fillings</p>
+            <div class="social">
+              <a href="#" aria-label="Facebook"><svg class="icon sm"><use href="#ic-facebook"/></svg></a>
+            </div>
+          </article>
+          <article class="card doc">
+            <img class="avatar" alt="Dr Dina Mohamed portrait" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><rect width='100%25' height='100%25' fill='%23e0f2fe'/><circle cx='160' cy='120' r='60' fill='%2399d6f9'/><rect x='90' y='200' width='140' height='80' rx='40' fill='%2399d6f9'/></svg>">
+            <h3>Dina Mohamed</h3>
+            <p data-i18n="spec.general">Dentist</p>
+          </article>
+          <article class="card doc">
+            <img class="avatar" alt="Dr Hadeer Mohamed Rabie portrait" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><rect width='100%25' height='100%25' fill='%23e0f2fe'/><circle cx='160' cy='120' r='60' fill='%2399d6f9'/><rect x='90' y='200' width='140' height='80' rx='40' fill='%2399d6f9'/></svg>">
+            <h3>Hadeer Mohamed Rabie</h3>
+            <p data-i18n="spec.general">Dentist</p>
+          </article>
+          <article class="card doc">
+            <img class="avatar" alt="Dr Souhila Ibrahim portrait" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><rect width='100%25' height='100%25' fill='%23e0f2fe'/><circle cx='160' cy='120' r='60' fill='%2399d6f9'/><rect x='90' y='200' width='140' height='80' rx='40' fill='%2399d6f9'/></svg>">
+            <h3>Souhila Ibrahim</h3>
+            <p data-i18n="spec.general">Dentist</p>
+          </article>
+          <article class="card doc">
+            <img class="avatar" alt="Dr Basant Abu Elwafa portrait" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><rect width='100%25' height='100%25' fill='%23e0f2fe'/><circle cx='160' cy='120' r='60' fill='%2399d6f9'/><rect x='90' y='200' width='140' height='80' rx='40' fill='%2399d6f9'/></svg>">
+            <h3>Basant Abu Elwafa</h3>
+            <p data-i18n="spec.general">Dentist</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointments -->
+    <section id="appointments" class="section alt">
+      <div class="container grid-2">
+        <form id="bookingForm" class="card form" novalidate>
+          <h2 data-i18n="appt.title">Book an Appointment</h2>
+          <div class="row">
+            <label class="field">
+              <span data-i18n="form.name">Full Name</span>
+              <input required type="text" id="name" name="name" placeholder="Your name" autocomplete="name"/>
+              <small class="error" aria-live="polite"></small>
+            </label>
+            <label class="field">
+              <span data-i18n="form.phone">Phone</span>
+              <input required type="tel" id="phone" name="phone" placeholder="0111 7774313" autocomplete="tel"/>
+              <small class="error" aria-live="polite"></small>
+            </label>
+          </div>
+          <div class="row">
+            <label class="field">
+              <span data-i18n="form.service">Service</span>
+              <select required id="service" name="service">
+                <option value="" disabled selected data-i18n="form.choose">Choose...</option>
+                <option value="Fillings" data-i18n="services.fillings">Fillings</option>
+                <option value="Braces" data-i18n="services.braces">Braces</option>
+                <option value="Whitening" data-i18n="services.whitening">Whitening</option>
+                <option value="Dental Implants" data-i18n="services.implants">Dental Implants</option>
+              </select>
+              <small class="error" aria-live="polite"></small>
+            </label>
+            <label class="field">
+              <span data-i18n="form.date">Preferred Date</span>
+              <input required type="date" id="date" name="date" min="" />
+              <small class="error" aria-live="polite"></small>
+            </label>
+          </div>
+          <button class="btn primary" type="submit" data-i18n="form.submit">Submit</button>
+          <p class="muted" data-i18n="hours">Working hours: 10:00 AM – 10:00 PM</p>
+        </form>
+
+        <!-- Before/After Slider -->
+        <div class="card before-after">
+          <h3 data-i18n="ba.title">Before &amp; After</h3>
+          <div class="ba-wrap" aria-label="Before and after comparison">
+            <img class="ba-img before" alt="Before whitening" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='600'><defs><linearGradient id='a' x1='0' x2='1'><stop offset='0' stop-color='%23fde68a'/><stop offset='1' stop-color='%23fee2e2'/></linearGradient></defs><rect width='100%25' height='100%25' fill='url(%23a)'/><text x='50%25' y='50%25' text-anchor='middle' font-size='48' font-family='Arial' fill='%239ca3af'>Before</text></svg>">
+            <img class="ba-img after" alt="After whitening" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='600'><defs><linearGradient id='b' x1='0' x2='1'><stop offset='0' stop-color='%23e0f2fe'/><stop offset='1' stop-color='%23f0fdf4'/></linearGradient></defs><rect width='100%25' height='100%25' fill='url(%23b)'/><text x='50%25' y='50%25' text-anchor='middle' font-size='48' font-family='Arial' fill='%236b7280'>After</text></svg>">
+            <input type="range" id="baSlider" min="0" max="100" value="50" aria-label="Slide to compare"/>
+            <div class="ba-handle" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <h2 class="center" data-i18n="testimonials.title">What Our Patients Say</h2>
+        <div class="slider card" aria-roledescription="carousel" aria-label="Testimonials">
+          <div class="slides">
+            <figure class="slide active">
+              <blockquote>“Excellent care and friendly staff. My braces journey was smooth!”</blockquote>
+              <figcaption>— Mariam S.</figcaption>
+            </figure>
+            <figure class="slide">
+              <blockquote>“Root canal was painless and fast. Highly recommend.”</blockquote>
+              <figcaption>— Ahmed R.</figcaption>
+            </figure>
+            <figure class="slide">
+              <blockquote>“Whitening results were amazing. Thank you Ora!”</blockquote>
+              <figcaption>— Youssef A.</figcaption>
+            </figure>
+          </div>
+          <button class="icon-btn prev" aria-label="Previous"><svg class="icon"><use href="#ic-arrow"/></svg></button>
+          <button class="icon-btn next" aria-label="Next"><svg class="icon"><use href="#ic-arrow"/></svg></button>
+          <div class="dots" role="tablist" aria-label="Slides"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section id="video" class="section alt">
+      <div class="container grid-2">
+        <div>
+          <h2 data-i18n="video.title">Clinic Tour</h2>
+          <p data-i18n="video.desc">Take a quick look at our comfortable and modern clinic.</p>
+          <button id="openVideo" class="btn secondary">
+            <svg class="icon"><use href="#ic-play"/></svg>
+            <span data-i18n="video.play">Play Video</span>
+          </button>
+          <p class="muted" data-i18n="video.note">Video opens in a modal.</p>
+        </div>
+        <div class="video-poster" aria-hidden="true">
+          <div class="poster-mark">
+            <svg class="tooth lg"><use href="#ic-tooth"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="section">
+      <div class="container">
+        <h2 class="center" data-i18n="blog.title">Dental Care Tips</h2>
+        <div class="cards blog-grid">
+          <article class="card blog">
+            <h3 data-i18n="blog.art1.title">How to Brush Effectively</h3>
+            <p data-i18n="blog.art1.desc">Use gentle circular motions for two minutes, twice a day.</p>
+            <a href="#" class="link" aria-label="Read more">Read more</a>
+          </article>
+          <article class="card blog">
+            <h3 data-i18n="blog.art2.title">Flossing 101</h3>
+            <p data-i18n="blog.art2.desc">Floss daily to prevent gum disease and cavities between teeth.</p>
+            <a href="#" class="link">Read more</a>
+          </article>
+          <article class="card blog">
+            <h3 data-i18n="blog.art3.title">When to See a Dentist</h3>
+            <p data-i18n="blog.art3.desc">Visit every 6 months or if you notice pain, bleeding gums, or sensitivity.</p>
+            <a href="#" class="link">Read more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ / Certifications -->
+    <section id="faq" class="section alt">
+      <div class="container grid-2">
+        <div>
+          <h2 data-i18n="faq.title">FAQ</h2>
+          <details class="faq"><summary data-i18n="faq.q1">Do braces hurt?</summary><p data-i18n="faq.a1">You may feel mild pressure for a few days; it improves quickly.</p></details>
+          <details class="faq"><summary data-i18n="faq.q2">Are root canals painful?</summary><p data-i18n="faq.a2">With modern anesthesia, most patients feel comfortable during treatment.</p></details>
+          <details class="faq"><summary data-i18n="faq.q3">How long does whitening last?</summary><p data-i18n="faq.a3">12–24 months depending on diet and care.</p></details>
+        </div>
+        <div>
+          <h2 data-i18n="certs.title">Certifications &amp; Awards</h2>
+          <ul class="checks">
+            <li><svg class="icon sm"><use href="#ic-check"/></svg><span>ISO Sterilization Protocols</span></li>
+            <li><svg class="icon sm"><use href="#ic-check"/></svg><span>Egyptian Dental Association Member</span></li>
+            <li><svg class="icon sm"><use href="#ic-check"/></svg><span>Top Clinic Award 2024</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2 data-i18n="contact.title">Contact Us</h2>
+          <ul class="contact-list">
+            <li><svg class="icon sm"><use href="#ic-phone"/></svg> <a href="tel:034203964">034203964</a></li>
+            <li><svg class="icon sm"><use href="#ic-phone"/></svg> <a href="tel:01117774313">0111 7774313</a></li>
+            <li><strong data-i18n="contact.addr.title">Address:</strong> <span data-i18n="contact.addr.text">برج (د) عمارات بانوراما سموحه، بجوار نادي النصر اخر كوبري ١٥ مايو خلف هاني ميكس وبنك كريدت اجريكول، فوق شركة مزايا للسياحة – العيادة الدور الأول اخر الطرقه يسار.</span></li>
+            <li><strong data-i18n="hours.title">Working hours:</strong> <span data-i18n="hours">10:00 AM – 10:00 PM</span></li>
+          </ul>
+          <div class="row gap">
+            <a class="btn secondary" href="https://wa.me/201117774313" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#ic-whatsapp"/></svg> WhatsApp
+            </a>
+            <a class="btn ghost" href="https://facebook.com" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#ic-facebook"/></svg> Facebook
+            </a>
+          </div>
+        </div>
+        <div class="map-card card">
+          <iframe title="Ora Dental Clinic location" width="100%" height="260" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Smouha%2C%20Alexandria%2C%20Egypt&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container row wrap">
+      <nav aria-label="Footer" class="footer-links">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#appointments" data-i18n="nav.appointments">Appointments</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <p class="muted">© <span id="year"></span> Ora Dental Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Appointment -->
+  <div class="floating">
+    <a class="fab phone" href="tel:01117774313" aria-label="Call now"><svg class="icon"><use href="#ic-phone"/></svg></a>
+    <a class="fab calendar" href="#appointments" aria-label="Book appointment"><svg class="icon"><use href="#ic-calendar"/></svg></a>
+  </div>
+
+  <!-- Chatbot Modal -->
+  <div id="chatModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="chatTitle" hidden>
+    <div class="modal-content">
+      <button class="icon-btn close" data-close aria-label="Close">
+        ✕
+      </button>
+      <h3 id="chatTitle" data-i18n="chat.title">Online Consultation</h3>
+      <div id="chatLog" class="chat-log" aria-live="polite">
+        <div class="bot">Hi! How can we help? Ask about braces, whitening, implants, or bookings.</div>
+      </div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" type="text" placeholder="Type your message..." aria-label="Message"/>
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+      <small class="muted" data-i18n="chat.note">This is a demo assistant — no medical advice.</small>
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div id="videoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="videoTitle" hidden>
+    <div class="modal-content video">
+      <button class="icon-btn close" data-close aria-label="Close">✕</button>
+      <h3 id="videoTitle" data-i18n="video.title">Clinic Tour</h3>
+      <div class="video-frame" id="videoFrame" role="region" aria-label="Video player">
+        <!-- YouTube iframe injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
